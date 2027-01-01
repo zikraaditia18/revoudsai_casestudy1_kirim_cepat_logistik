@@ -15,16 +15,22 @@ to shift Antar Jaya's Surabaya volume to Kilat Express and review that operation
 See [`decision_brief.md`](decision_brief.md) for the full decision summary.
 
 ## Repository Structure
+
+```
+.
 ├── data/
-│ ├── raw/ # Original dataset (as received)
-│ └── processed/ # Cleaned dataset (output of the notebook)
+│   ├── raw/                 # Original dataset (as received)
+│   │   └── kirim_cepat_delivery_events.csv
+│   └── processed/           # Cleaned dataset (output of the notebook)
+│       └── kirim_cepat_clean.csv
 ├── docs/
-│ └── data_dictionary.md
+│   └── data_dictionary.md
 ├── notebooks/
-│ └── casestudy1_kirim_cepat_analysis.ipynb
+│   └── casestudy1_kirim_cepat_analysis.ipynb
 ├── decision_brief.md
 ├── README.md
 └── .gitignore
+```
 
 
 ## Data
